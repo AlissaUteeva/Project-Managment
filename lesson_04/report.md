@@ -6,19 +6,17 @@
 
 Задача 1: [[https://b24-fvxpmj.bitrix24.ru/workgroups/group/2/]]
 
-Источник требований: [[ССЫЛКА_НА_ЗАДАЧУ_ТЕМЫ_3]]
+Общая задача: [[https://b24-fvxpmj.bitrix24.ru/company/personal/user/1/tasks/task/view/10/]]
 
-Общая задача: [[ССЫЛКА_НА_ОБЩУЮ_ЗАДАЧУ]]
+А1: [[https://b24-fvxpmj.bitrix24.ru/company/personal/user/1/tasks/task/view/10/]]
 
-А1: [[ССЫЛКА_НА_А1]]
+А2: [[https://b24-fvxpmj.bitrix24.ru/company/personal/user/1/tasks/task/view/20/]]
 
-А2: [[ССЫЛКА_НА_А2]]
+Б: [[https://b24-fvxpmj.bitrix24.ru/company/personal/user/1/tasks/task/view/16/]]
 
-Б: [[ССЫЛКА_НА_Б]]
+В: [[https://b24-fvxpmj.bitrix24.ru/company/personal/user/1/tasks/task/view/12/]]
 
-В: [[ССЫЛКА_НА_В]]
-
-Г: [[ССЫЛКА_НА_Г]]
+Г: [[https://b24-fvxpmj.bitrix24.ru/company/personal/user/1/tasks/task/view/22/]]
 
 ## Скриншоты
 
