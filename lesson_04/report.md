@@ -1,10 +1,10 @@
 # Отчёт. От требований к плану работ
 
-Замените `[[...]]` своими ссылками. Снимки загрузите в `screenshots/`.
+Репозиторий: [[https://github.com/AlissaUteeva/Project-Managment/tree/main]]
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
+Проект: [[https://b24-fvxpmj.bitrix24.ru/workgroups/group/2/]]
 
-Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ]]
+Задача 1: [[https://b24-fvxpmj.bitrix24.ru/workgroups/group/2/]]
 
 Источник требований: [[ССЫЛКА_НА_ЗАДАЧУ_ТЕМЫ_3]]
 
